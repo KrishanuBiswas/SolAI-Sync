@@ -12,3 +12,12 @@
 * `design.md`: System architecture and AWS integration workflow.
 
 *Developed for the AI for Bharat Hackathon 2026.*
+### 📊 System Flow
+```mermaid
+graph TD
+    A[Solar Panel + LDR Sensors] --> B[ESP32 Microcontroller]
+    B --> C{Power Drop?}
+    C -- Yes --> D[AWS Rekognition: Check for Dust]
+    D -- Dust Found --> E[Trigger Cleaning Pump]
+    C -- No --> F[Continue Tracking Sun]
+    B --> G[AWS Bedrock: Hinglish Health Report]
