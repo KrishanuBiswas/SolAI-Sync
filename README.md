@@ -1,2 +1,14 @@
-# SolAI-Sync
-AI-driven autonomous solar tracking and self-cleaning system for rural innovation
+# ☀️ SolAI-Sync: Rural Solar Optimization
+
+**SolAI-Sync** is an AI-driven autonomous solar tracking and self-cleaning system designed to empower rural India by maximizing solar efficiency.
+
+## 🚀 Key Features
+* **AI-Vision Cleaning:** Uses Amazon Rekognition to detect dust/soiling.
+* **Smart Tracking:** Dual-axis tracking for 25%+ energy gain.
+* **Hinglish Assistant:** An Amazon Bedrock-powered voice bot for local farmers.
+
+## 🛠️ Project Structure
+* `requirements.md`: Detailed functional and technical needs.
+* `design.md`: System architecture and AWS integration workflow.
+
+*Developed for the AI for Bharat Hackathon 2026.*
